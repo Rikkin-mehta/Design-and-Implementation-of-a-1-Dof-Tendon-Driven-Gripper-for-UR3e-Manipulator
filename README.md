@@ -60,15 +60,7 @@ Soft pads improve contact friction and grip stability.
 Key Concept:
 Mechanical design replaces sensing + feedback control.
 
-🛠 Technology Stack
-Domain	Implementation
-Mechanical	CAD + 3D printed PLA structure
-Actuation	High-torque servo motor
-Transmission	Tendon-based cable routing
-Control Hardware	Arduino microcontroller
-Communication	XBee wireless module
-Robot Platform	UR3e manipulator
-Fabrication	Additive manufacturing
+
 
 🔌 Electrical & Control Integration
 
@@ -97,12 +89,11 @@ No complex feedback loop required due to mechanical adaptability
 ✔ Reduced actuator count
 
 📊 Experimental Evaluation
-Parameter	Result
-Grasp Trials	13
-Successful Grasps	9
-Objects Tested	Varied shapes & sizes
-Integration	Mounted on UR3e
-Evaluation Method	Timed pick-and-lift
+Grasp Trials - 13
+; Successful Grasps - 9
+; Objects Tested - Varied shapes & sizes
+; Integration- Mounted on UR3e
+; Evaluation Method - Timed pick-and-lift
 
 Performance demonstrates functional adaptability with a single actuator system
 
